@@ -1,5 +1,6 @@
-import numpy as np 
-a=np.array([1,2,3,4,5,])
-print(a)
-print(np.min)
-print(np.max)
+from nltk.util import ngrams 
+sentence="AI is a branch of computer science"
+n=2
+bigram=ngrams(sentence.split(),n)
+for grams in bigram:
+    print(grams)
